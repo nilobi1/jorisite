@@ -343,7 +343,26 @@ function listenToReviews() {
         });
     });
 }
+// --- 📢 دالة إضافة إعلان جديد ---
+window.adminAddAnnouncement = async () => {
+    const title = document.getElementById('admin-ann-title').value;
+    const desc = document.getElementById('admin-ann-desc').value;
 
+    if (!title || !desc) return alert("لطفاً اكتبي عنوان وتفاصيل الإعلان 📢");
+
+    try {
+        await addDoc(collection(db, "announcements"), {
+            title: title,
+            description: desc,
+            createdAt: serverTimestamp()
+        });
+        alert("تم نشر الإعلان بنجاح! 🚀");
+        document.getElementById('admin-ann-title').value = "";
+        document.getElementById('admin-ann-desc').value = "";
+    } catch (e) {
+        alert("فشل نشر الإعلان، تأكدي من الصلاحيات");
+    }
+};
 // --- 🛠️ دوال المسح العامة ---
 window.deleteEntry = async (col, id) => {
     if (confirm("سيتم الحذف نهائياً، هل أنت متأكد؟")) {
