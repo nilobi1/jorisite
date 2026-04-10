@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>jorisite</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطور ماليًا مع جوري عبدالله</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: 'Tajawal', sans-serif; }
+        .custom-scroll::-webkit-scrollbar { width: 5px; }
+        .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 10px; }
+        .pulse-btn { animation: pulse 2s infinite; }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="bg-[#F8FAFC]"> 
+    
+    <nav class="p-6 fixed top-0 left-0 right-0 z-[1000] bg-[#D3DFF2]/80 backdrop-blur-md border-b border-black/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tight text-[#18202B] w-40 text-right">JORISITE</div>
+            
+            <div class="hidden md:flex gap-8 font-bold text-sm text-[#18202B] flex-1 justify-center">
+                <a href="#home" class="hover:opacity-60 transition">الرئيسية</a>
+                <a href="#about" class="hover:opacity-60 transition">من هي جوري؟</a>
+                <a href="#booking" class="hover:opacity-60 transition">حجز استشارة</a>
+                <a href="#training-packages" class="hover:opacity-60 transition">الدورات</a>
+                <a href="#success-stories" class="hover:opacity-60 transition">الآراء</a>
+            </div>
+
+            <div class="flex items-center gap-4 w-40 justify-end">
+                <button id="admin-icon-btn" class="hidden items-center justify-center w-8 h-8 bg-yellow-400 rounded-full shadow-lg hover:scale-110 transition-all cursor-pointer">
+                    👑
+                </button>
+                <button id="auth-header-btn" class="bg-[#18202B] text-white px-6 py-2 rounded-full text-xs font-bold transition-all active:scale-95 whitespace-nowrap">
+                    تسجيل الدخول
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="h-24"></div>
+    <div id="news-feed-container" class="max-w-4xl mx-auto px-6 mt-8"></div>
+
+    <header id="home" class="py-16 px-6 text-center max-w-4xl mx-auto relative">
+        <div class="inline-block mb-4 relative">
+            <div class="bg-[#18202B] text-white px-5 py-1.5 rounded-full text-[11px] font-bold tracking-wide shadow-md border border-white/10">
+                مدربة سعودية معتمدة عالميًا
+            </div>
+            <div class="w-0 h-0 border-l-[5px] border-l-transparent border-r-[5px] border-r-transparent border-t-[7px] border-[#18202B] mx-auto"></div>
+        </div>
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 text-[#18202B]">
+            تطور ماليًا مع <span class="text-[#4A6FA5] transition-colors duration-500 hover:text-[#93A4C1]">جوري عبدالله</span>
+        </h1>
+        <p class="text-lg opacity-80 mb-10 leading-relaxed text-[#18202B]">مكانك الصح لاحتراف الأسواق المالية بشكل قانوني و مبتكر. واضعة بين يديكِ خبرة السنوات لنرسم معاً طريقك نحو الاستقلال المالي.</p>
+        <div class="flex flex-col gap-4 max-w-xs mx-auto">
+            <a href="#booking" class="bg-[#18202B] text-white pulse-btn py-4 rounded-xl font-bold text-center text-lg shadow-sm flex items-center justify-center gap-2">
+                <span>احجز استشارة مجانية</span>
+                <span>📞</span>
+            </a>
+            <a href="#training-packages" class="border-2 border-[#18202B] py-4 rounded-xl font-bold text-center text-lg text-[#18202B] flex items-center justify-center gap-2 group">
+                <span>تصفح الدورات</span>
+                <span class="transform group-hover:translate-x-1 transition-transform">←</span>
+            </a>
+        </div>
+    </header>
+
+    <section id="honors-section" class="py-12 px-6 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-[2.5rem] border border-[#18202B]/5 shadow-xl relative overflow-hidden group">
+                <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition"><span class="text-6xl">⭐</span></div>
+                <h3 class="text-2xl font-black text-[#18202B] mb-6 flex items-center gap-3">
+                    <span class="bg-blue-100 p-2 rounded-xl text-xl">💎</span> المتدربات المتميزات
+                </h3>
+                <div id="honors-list" class="space-y-4">
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-2xl border border-dashed border-gray-200">
+                        <p class="text-gray-400 text-sm italic">سيتم عرض قائمة المتميزات هنا...</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#18202B] p-8 rounded-[2.5rem] shadow-2xl relative overflow-hidden group">
+                <div class="absolute top-0 left-0 p-4 opacity-10 group-hover:opacity-20 transition"><span class="text-6xl text-white">🏆</span></div>
+                <h3 class="text-2xl font-black text-white mb-6 flex items-center gap-3">
+                    <span class="bg-yellow-500/20 p-2 rounded-xl text-xl">👑</span> نجمة الأسبوع
+                </h3>
+                <div id="weekly-star-display" class="space-y-4 text-center">
+                    <div class="flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/10">
+                        <p class="text-gray-400 text-sm italic">سيتم ترشيح نجمة الأسبوع قريباً...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 px-6 max-w-5xl mx-auto border-t border-black/5">
+        <div class="bg-white/50 backdrop-blur-xl rounded-[3.5rem] p-8 md:p-14 shadow-2xl border border-white/40 flex flex-col md:flex-row items-center gap-12 transition-all hover:shadow-3xl">
+            <div class="relative group">
+                <div class="w-36 h-36 md:w-48 md:h-48 bg-gradient-to-tr from-[#D3DFF2] to-white rounded-[2.5rem] flex items-center justify-center text-7xl shadow-inner border-2 border-white/50 transform group-hover:scale-105 transition-transform duration-500 overflow-hidden">
+                    <span>👩‍🏫</span>
+                </div>
+                <div class="absolute -bottom-4 -right-4 bg-[#18202B] text-white px-6 py-3 rounded-2xl font-bold text-sm shadow-xl flex items-center gap-2">
+                    <span class="text-lg">✨</span> +4 سنوات خبرة
+                </div>
+            </div>
+            <div class="flex-1 text-center md:text-right">
+                <h2 class="text-4xl font-black mb-6 text-[#18202B]">من هي جوري عبدالله؟</h2>
+                <p class="text-xl leading-relaxed text-[#18202B]/90 mb-8 font-medium">
+                    مدربة سعودية معتمدة في مجال التدريب المالي، حاصلة علي شهادة مدرب معتمد في مجال التدريب تعمل ضمن اول شركة سعودية مُصرحة بترخيص الـTM في النطاق التعليمي " شركة مثقف ". هدفها مبني على تمكين و تطوير الفرد في مجال المال و القدرة على الاعتماد على الذات
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+                    <div class="bg-[#18202B]/5 p-4 rounded-2xl border border-[#18202B]/10 hover:bg-[#18202B] hover:text-white transition-all">
+                        <div class="text-2xl mb-2">🎯</div>
+                        <p class="text-xs font-bold leading-relaxed">يتم تقديم خطة ربحية حسب هدف الفرد ضمن تحديات مثقف</p>
+                    </div>
+                    <div class="bg-[#18202B]/5 p-4 rounded-2xl border border-[#18202B]/10 hover:bg-[#18202B] hover:text-white transition-all">
+                        <div class="text-2xl mb-2">📈</div>
+                        <p class="text-xs font-bold leading-relaxed">متابعة فورية لتقدم الفرد يوميًا مع توجيه مستمر</p>
+                    </div>
+                    <div class="bg-[#18202B]/5 p-4 rounded-2xl border border-[#18202B]/10 hover:bg-[#18202B] hover:text-white transition-all">
+                        <div class="text-2xl mb-2">👥</div>
+                        <p class="text-xs font-bold leading-relaxed">جلسات خاصة للاجابة على الاستفسارات او التطبيق المباشر</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap justify-center md:justify-start gap-3">
+                    <a href="https://www.instagram.com/nilobi1" target="_blank" class="bg-white/80 px-5 py-3 rounded-2xl shadow-sm border border-black/5 font-bold text-sm text-[#E1306C]">Instagram</a>
+                    <a href="https://www.tiktok.com/@joriaabdullah" target="_blank" class="bg-white/80 px-5 py-3 rounded-2xl shadow-sm border border-black/5 font-bold text-sm text-black">TikTok</a>
+                    <a href="https://t.me/joriaabdullah" target="_blank" class="bg-white/80 px-5 py-3 rounded-2xl shadow-sm border border-black/5 font-bold text-sm text-[#0088cc]">Telegram</a>
+                    <a href="https://wa.me/966508336572" target="_blank" class="bg-green-500 text-white px-5 py-3 rounded-2xl shadow-lg font-bold text-sm">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="methodology" class="py-20 px-6 max-w-7xl mx-auto border-t border-black/5 text-right">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-black text-[#18202B] mb-4">المنهجية</h2>
+            <h3 class="text-2xl font-bold text-[#4A6FA5] mb-4">خطواتي معكِ</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div class="bg-white/50 backdrop-blur-md p-8 rounded-[2.5rem] border border-black/5 relative overflow-hidden shadow-sm">
+                <span class="text-5xl font-black opacity-10 absolute -top-2 -left-2">01</span>
+                <div class="text-4xl mb-6">📝</div>
+                <h4 class="text-xl font-bold mb-3">التقييم الأولي</h4>
+                <p class="text-sm opacity-80">ابدأ بفهم مستواك الحالي وأهدافك لاختيار خطة مخصصة.</p>
+            </div>
+            <div class="bg-white/50 backdrop-blur-md p-8 rounded-[2.5rem] border border-black/5 relative overflow-hidden shadow-sm">
+                <span class="text-5xl font-black opacity-10 absolute -top-2 -left-2">02</span>
+                <div class="text-4xl mb-6">📚</div>
+                <h4 class="text-xl font-bold mb-3">التأسيس النظري</h4>
+                <p class="text-sm opacity-80">تغطية أساسيات الأسواق المالية بطريقة مبسطة.</p>
+            </div>
+            <div class="bg-white/50 backdrop-blur-md p-8 rounded-[2.5rem] border border-black/5 relative overflow-hidden shadow-sm">
+                <span class="text-5xl font-black opacity-10 absolute -top-2 -left-2">03</span>
+                <div class="text-4xl mb-6">💻</div>
+                <h4 class="text-xl font-bold mb-3">التطبيق العملي</h4>
+                <p class="text-sm opacity-80">فهم اتجاهات السوق وتحديد فرص البيع والشراء.</p>
+            </div>
+            <div class="bg-white/50 backdrop-blur-md p-8 rounded-[2.5rem] border border-black/5 relative overflow-hidden shadow-sm">
+                <span class="text-5xl font-black opacity-10 absolute -top-2 -left-2">04</span>
+                <div class="text-4xl mb-6">👩‍🏫</div>
+                <h4 class="text-xl font-bold mb-3">الممارسة والمتابعة</h4>
+                <p class="text-sm opacity-80">متابعة يومية للتقدم مع توجيه وملاحظات مستمرة.</p>
+            </div>
+            <div class="bg-white/50 backdrop-blur-md p-8 rounded-[2.5rem] border border-black/5 relative overflow-hidden shadow-sm">
+                <span class="text-5xl font-black opacity-10 absolute -top-2 -left-2">05</span>
+                <div class="text-4xl mb-6">🚀</div>
+                <h4 class="text-xl font-bold mb-3">الاعتماد على الذات</h4>
+                <p class="text-sm opacity-80">البدء بالتمكن من التداول دون الحاجة لتوجيه.</p>
+            </div>
+        </div>
+    </section>
+
+   <section id="success-stories" class="py-20 px-6 max-w-7xl mx-auto text-center border-t border-black/5">
+        <h2 class="text-3xl font-bold mb-12 text-[#18202B]">ثمار استثمارات متدربيني ✨</h2>
+        <div id="results-slider" class="columns-2 md:columns-4 gap-6 space-y-6 mb-24">
+            <div class="break-inside-avoid rounded-3xl overflow-hidden shadow-lg transform hover:scale-105 transition mb-6">
+                <img src="IMG_5680.jpg" alt="نتيجة متدربة" class="w-full h-auto object-cover">
+            </div>
+        </div>
+        
+       <div id="reviews" class="max-w-xl mx-auto bg-white/30 backdrop-blur-md p-10 rounded-[3rem] border-2 border-dashed border-[#18202B]/30">
+            <h2 class="text-2xl font-bold mb-6 text-right text-[#18202B]">شاركِ تجربتك</h2>
+            <div id="reviews-display" class="mb-8 space-y-4 text-right"></div>
+            
+            <div class="space-y-4">
+                <input type="text" id="rev_name" placeholder="الاسم" class="w-full p-3 rounded-xl outline-none bg-white/60">
+                <select id="rev_track" class="w-full p-3 rounded-xl outline-none text-right bg-white/60">
+                    <option value="" disabled selected>المسار التعليمي</option>
+                    <option value="الماسي 💎">الماسي</option>
+                    <option value="برونزي 🥉">برونزي</option>
+                    <option value="اقتصادي 💵">اقتصادي</option>
+                </select>
+                <textarea id="rev_text" placeholder="رأيك الصريح وتجربتك الملموسة..." rows="3" class="w-full p-3 rounded-xl outline-none bg-white/60"></textarea>
+                
+                <button id="publish-rev-btn" onclick="window.publishReview()" class="w-full py-4 bg-[#18202B] text-white rounded-xl font-bold shadow-md">نشر التجربة</button>
+            </div>
+        </div>
+   <section id="training-packages" class="py-20 px-6 max-w-7xl mx-auto text-right border-t border-black/5">
+    <h2 class="text-3xl font-bold text-center mb-12 text-[#18202B]">دورات التدريب والاحتراف</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        
+        <div class="bg-white p-8 rounded-[2.5rem] border border-black/5 shadow-xl transition-transform hover:scale-[1.02]">
+            <span class="bg-[#E2E8F0] text-[#475569] px-3 py-1 rounded-full text-[10px] font-bold uppercase">Basic 🟢</span>
+            <h3 class="font-black text-3xl mt-4 mb-2">الدورة الاقتصادية</h3>
+            <p class="text-sm text-gray-400 mb-6">"بداية موّفقة"</p>
+            <p class="text-[11px] font-bold text-blue-600 mb-4">يشمل 45% من المميزات و الخدمات المتوفرة</p>
+            <div class="mb-6">
+                <div class="text-4xl font-black">320$</div>
+                <div class="text-sm text-gray-400">1200 ريال لمدة شهرين</div>
+                <div class="text-sm text-green-600 font-bold mt-1">✅ خطة ربح 10,000 ريال سعودي</div>
+                <div class="text-[10px] text-gray-400">تجديد اختياري: 199 ريال / 53$</div>
+            </div>
+            <div class="space-y-3 border-t pt-6 text-sm">
+                <div class="flex justify-between"><span>تأسيس لسوق العملات الاجنبية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تأسيس لسوق العملات الرقمية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>مشورات ربحية محدودة للعملات الرقمية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تحليل فني لفهم تحركات الاسواق</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تحليل الاخبار لفهم التحركات الاقتصادية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>مجموعات تفاعلية و متابعة شخصية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>مكالمات مباشرة لتعزيز الفهم العملي</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between text-gray-300"><span>تحليل SMC لفهم تحركات البنوك العالمية</span><span>❎</span></div>
+                <div class="flex justify-between text-gray-300"><span>تحليل RTM لفهم تحركات كبار المستثمرين</span><span>❎</span></div>
+                <div class="flex justify-between text-gray-300"><span>مشورات ذهب</span><span>❎</span></div>
+            </div>
+            <button onclick="window.location.href='https://t.me/joriaabdullah?text=أنا مستعد للبدء، وقد اخترت المسار الاقتصادي 🟢'" class="bg-[#18202B] text-white w-full py-4 rounded-2xl font-bold mt-8">اشترك الان</button>
+        </div>
+
+        <div class="bg-white p-8 rounded-[2.5rem] border-2 border-[#18202B] shadow-2xl scale-105 z-10 transition-transform hover:scale-[1.07]">
+            <div class="flex justify-between mb-4">
+                <span class="bg-[#18202B] text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase">Advanced 🔵</span>
+                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-[10px] font-black">الأكثر طلباً</span>
+            </div>
+            <h3 class="font-black text-3xl mb-2">الدورة البرونزية</h3>
+            <p class="text-sm text-gray-400 mb-6">"خير الامور اوسطها"</p>
+            <p class="text-[11px] font-bold text-blue-600 mb-4">يشمل 75% من المميزات و الخدمات المتوفرة</p>
+            <div class="mb-6">
+                <div class="text-4xl font-black">880$</div>
+                <div class="text-sm text-gray-400">3300 ريال لمدة شهرين</div>
+                <div class="text-sm text-green-600 font-bold mt-1">✅ خطة ربح 30,000 ريال سعودي</div>
+                <div class="text-[10px] text-gray-400">تجديد اختياري: 599 ريال / 149$</div>
+            </div>
+            <div class="space-y-3 border-t pt-6 text-sm">
+                <div class="flex justify-between"><span>تأسيس لسوق العملات الاجنبية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تأسيس لسوق العملات الرقمية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between font-bold text-blue-700"><span>مشورات ربحية لا محدودة للعملات الرقمية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تحليل فني لفهم تحركات الاسواق</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تحليل الاخبار لفهم التحركات الاقتصادية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>مجموعات تفاعلية و متابعة شخصية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>مكالمات مباشرة لتعزيز الفهم العملي</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between font-bold text-blue-700"><span>تحليل SMC</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between text-gray-300"><span>تحليل RTM</span><span>❎</span></div>
+                <div class="flex justify-between text-gray-300"><span>مشورات ذهب</span><span>❎</span></div>
+            </div>
+            <button onclick="window.location.href='https://t.me/joriaabdullah?text=أنا مستعد للبدء، وقد اخترت المسار البرونزي 🔵'" class="bg-[#18202B] text-white w-full py-4 rounded-2xl font-bold mt-8">اشترك الان</button>
+        </div>
+
+        <div class="bg-white p-8 rounded-[2.5rem] border border-black/5 shadow-xl transition-transform hover:scale-[1.02]">
+            <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-[10px] font-bold uppercase">VIP 🟣</span>
+            <h3 class="font-black text-3xl mt-4 mb-2 text-purple-900">الدورة الالماسية</h3>
+            <p class="text-sm text-gray-400 mb-6">"المسار الملكي"</p>
+            <p class="text-[11px] font-bold text-purple-600 mb-4">يشمل 100% من المميزات و الخدمات المتوفرة</p>
+            <div class="mb-6">
+                <div class="text-4xl font-black">1586$</div>
+                <div class="text-sm text-gray-400">5949 ريال لمدة ثلاث اشهر</div>
+                <div class="text-sm text-green-600 font-bold mt-1">✅ خطة ربح 70,000 ريال سعودي</div>
+                <div class="text-[10px] text-gray-400">تجديد اختياري: 699 ريال / 186$</div>
+            </div>
+            <div class="space-y-3 border-t pt-6 text-sm font-bold">
+                <div class="flex justify-between"><span>تأسيس لسوق العملات الاجنبية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تأسيس لسوق العملات الرقمية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>مشورات ربحية محدودة للعملات الرقمية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تحليل فني</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>تحليل الاخبار</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>مجموعات تفاعلية و متابعة شخصية</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between"><span>مكالمات مباشرة</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between text-purple-700"><span>تحليل SMC</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between text-purple-700"><span>تحليل RTM</span><span class="text-green-500">✅</span></div>
+                <div class="flex justify-between text-purple-700"><span>مشورات ذهب</span><span class="text-green-500">✅</span></div>
+            </div>
+            <button onclick="window.location.href='https://t.me/joriaabdullah?text=أنا مستعد للبدء، وقد اخترت المسار الألماسي 🟣'" class="bg-purple-600 text-white w-full py-4 rounded-2xl font-bold mt-8">اشترك الان</button>
+        </div>
+    </div>
+</section>
+   <section id="booking" class="py-20 px-6 max-w-4xl mx-auto border-t border-black/5">
+        <div class="bg-white/40 backdrop-blur-md p-8 md:p-12 rounded-[3rem] shadow-xl border-2 border-dashed border-[#18202B]/20">
+            <h2 class="text-3xl font-bold mb-4 text-center text-[#18202B]">حجز الاستشارة المجانية 📞</h2>
+            <div id="booking-lock-message" class="text-center py-10 hidden">
+                <p class="text-lg font-bold text-gray-600 mb-6">لطفاً .. الحجز متاح فقط للاعضاء المسجلين، سجل دخولك ✨</p>
+                <button class="bg-[#18202B] text-white px-8 py-3 rounded-full font-bold">تسجيل الدخول</button>
+            </div>
+            <div id="booking-content">
+                <form id="booking-form" class="space-y-5">
+                    <input type="text" id="book_name" placeholder="الاسم الكامل" required class="w-full p-4 rounded-2xl border-none bg-white/80">
+                    <input type="email" id="book_email" placeholder="البريد الإلكتروني" required class="w-full p-4 rounded-2xl border-none bg-white/80">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="flex gap-2" dir="ltr">
+                            <input type="text" id="country_code" value="+966" required class="w-1/4 p-4 rounded-2xl border-none bg-white/80 text-center font-bold">
+                            <input type="tel" id="book_phone" placeholder="رقم الجوال" required class="w-3/4 p-4 rounded-2xl border-none bg-white/80 text-left">
+                        </div>
+                        <select id="book_time" required class="w-full p-4 rounded-2xl border-none bg-white/80 text-right">
+                            <option value="" disabled selected>حدد الوقت</option>
+                            <option>1:00 PM</option><option>3:00 PM</option><option>6:00 PM</option><option>9:00 PM</option>
+                        </select>
+                    </div>
+                    <textarea id="book_msg" placeholder="ملاحظات إضافية..." rows="3" class="w-full p-4 rounded-2xl border-none bg-white/80"></textarea>
+                    <div class="flex items-center gap-3"><input type="checkbox" id="reschedule_accept" required><label class="text-sm opacity-80">أقبل إعادة  الجدولة في حالة الطوارئ</label></div>
+                    <button type="submit" class="w-full py-5 bg-[#18202B] text-white rounded-2xl font-bold text-xl shadow-lg">تأكيد الحجز</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+   <section id="free-trial" class="py-20 px-6 max-w-4xl mx-auto border-t border-black/5 text-center">
+        <h2 class="text-3xl font-black text-[#18202B] mb-2">التجربة المجانية ✨</h2>
+        <div id="free-trial-lock-message" class="mb-12">
+            <p class="opacity-50 text-sm italic mb-4">يجب تسجيل الدخول لمشاهدة الدروس والمشاركة في الكويزات</p>
+            <button class="bg-[#18202B] text-white px-6 py-2 rounded-full text-xs font-bold">تسجيل الدخول الآن</button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white/40 backdrop-blur-md p-8 md:p-12 rounded-[3rem] border-2 border-dashed border-[#18202B]/10">
+                <div class="text-4xl mb-4 opacity-30">🎬</div><h3 class="text-2xl font-bold mb-6">الحلقات</h3>
+                <div id="episodes-display"><span class="text-xs font-bold bg-[#18202B]/5 text-[#18202B]/40 px-4 py-1 rounded-full uppercase block text-center">قريباً</span></div>
+            </div>
+            <div class="bg-white/40 backdrop-blur-md p-8 md:p-12 rounded-[3rem] border-2 border-dashed border-[#18202B]/10">
+                <div class="text-4xl mb-4 opacity-30">📝</div><h3 class="text-2xl font-bold mb-6">الكويزات</h3>
+                <div id="quizzes-display"><span class="text-xs font-bold bg-[#18202B]/5 text-[#18202B]/40 px-4 py-1 rounded-full uppercase block text-center">قريباً</span></div>
+            </div>
+        </div>
+    </section>
+   <div id="auth-modal" class="hidden fixed inset-0 bg-black/60 backdrop-blur-md z-[2000] flex items-center justify-center p-4">
+        <div class="bg-white rounded-[2.5rem] p-8 max-w-md w-full shadow-2xl relative">
+            <button id="close-auth-btn" class="absolute top-6 left-6 text-gray-400">✕</button>
+            <h2 id="auth-title" class="text-2xl font-black mb-6 text-[#18202B] text-right">تسجيل الدخول</h2>
+            <div class="space-y-4">
+                <input type="email" id="auth-email" placeholder="البريد الإلكتروني" class="w-full p-4 rounded-2xl border bg-gray-50 outline-none text-right">
+                <input type="password" id="auth-password" placeholder="كلمة المرور" class="w-full p-4 rounded-2xl border bg-gray-50 outline-none text-right">
+                <button id="auth-submit-btn" class="w-full bg-[#18202B] text-white py-4 rounded-2xl font-bold">دخول</button>
+            </div>
+            <p id="toggle-auth-btn" class="text-center mt-6 text-xs text-gray-500 cursor-pointer">تبديل بين (دخول / اشتراك)</p>
+        </div>
+    </div>
+
+    <div id="admin-dashboard" class="hidden fixed inset-0 bg-gray-100 z-[9999] overflow-y-auto p-4 md:p-10 text-right">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex justify-between items-center mb-10 bg-white p-6 rounded-3xl shadow-sm">
+                <button id="close-admin-btn" class="bg-red-50 text-red-600 px-6 py-2 rounded-full font-bold">إغلاق اللوحة ×</button>
+                <h2 class="text-2xl md:text-3xl font-black text-[#18202B]">لوحة الإدارة الكاملة 👑</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-10">
+                <div class="bg-white p-8 rounded-[2.5rem] shadow-sm">
+                    <h3 class="font-bold text-xl mb-6">📢 نشر إعلان جديد</h3>
+                    <input type="text" id="admin-ann-title" placeholder="عنوان الإعلان" class="w-full p-4 mb-4 bg-gray-50 rounded-2xl outline-none">
+                    <textarea id="admin-ann-desc" placeholder="تفاصيل الإعلان..." class="w-full p-4 mb-4 bg-gray-50 rounded-2xl outline-none" rows="3"></textarea>
+                    <button id="add-ann-btn" class="w-full bg-blue-600 text-white py-4 rounded-2xl font-bold">نشر الإعلان</button>
+                </div>
+                <div class="bg-white p-8 rounded-[2.5rem] shadow-sm lg:col-span-2">
+                    <h3 class="font-bold text-xl mb-6">📰 الإعلانات (للحذف)</h3>
+                    <div id="admin-news-list" class="grid grid-cols-1 md:grid-cols-2 gap-4 max-h-[350px] overflow-y-auto"></div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+                <div class="bg-white p-8 rounded-[2.5rem] shadow-sm border border-blue-50">
+                    <h3 class="font-bold text-xl mb-6 text-blue-600">💎 إضافة متدربة متميزة</h3>
+                    <div class="space-y-4">
+                        <input type="text" id="honored-name" placeholder="اسم المتدربة" class="w-full p-4 bg-gray-50 rounded-2xl outline-none">
+                        <input type="text" id="honored-track" placeholder="المسار" class="w-full p-4 bg-gray-50 rounded-2xl outline-none">
+                        <select id="honored-reason" class="w-full p-4 bg-gray-50 rounded-2xl font-bold">
+                            <option>الأفضل التزاماً ✅</option><option>الأكثر حماساً 🔥</option><option>تطبيق احترافي 🚀</option>
+                        </select>
+                        <button id="add-honor-btn" class="w-full bg-[#18202B] text-white py-4 rounded-2xl font-bold">إضافة للقائمة</button>
+                    </div>
+                </div>
+                <div class="bg-[#18202B] p-8 rounded-[2.5rem] shadow-sm text-white">
+                    <h3 class="font-bold text-xl mb-6 text-yellow-500">🏆 تتويج نجمة الأسبوع</h3>
+                    <div class="space-y-4 text-black">
+                        <input type="text" id="star-name" placeholder="اسم النجمة" class="w-full p-4 bg-white/10 rounded-2xl text-white">
+                        <button id="add-star-btn" class="w-full bg-yellow-500 text-[#18202B] py-4 rounded-2xl font-bold">إعلان النجمة 👑</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-[2.5rem] shadow-sm border border-gray-100 mb-10">
+                <h3 class="font-bold text-xl mb-6 text-purple-700">🎬 إضافة محتوى جديد</h3>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="p-6 bg-blue-50 rounded-3xl space-y-4">
+                        <h4 class="font-bold text-blue-800">فيديو (يوتيوب)</h4>
+                        <input type="text" id="admin-video-url" placeholder="رابط الفيديو" class="w-full p-3 rounded-xl border-none">
+                        <button id="add-video-btn" class="w-full bg-blue-600 text-white py-3 rounded-xl font-bold">نشر الفيديو</button>
+                    </div>
+                    <div class="p-6 bg-purple-50 rounded-3xl space-y-4">
+                        <h4 class="font-bold text-purple-800">كويز تفاعلي</h4>
+                        <button id="add-quiz-btn" class="w-full bg-purple-600 text-white py-3 rounded-xl font-bold">نشر الكويز</button>
+                    </div>
+                    <div class="p-6 bg-green-50 rounded-3xl space-y-4">
+                        <h4 class="font-bold text-green-800">صورة للنتائج</h4>
+                        <input type="text" id="admin-result-url" placeholder="رابط الصورة" class="w-full p-3 rounded-xl border-none">
+                        <button id="add-result-btn" class="w-full bg-green-600 text-white py-3 rounded-xl font-bold">نشر النتيجة</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-900 p-8 rounded-[2.5rem] shadow-sm text-white mb-10">
+                <h3 class="font-bold text-xl mb-6 border-b border-white/10 pb-4 text-yellow-500">⚙️ لوحة الحذف اليدوي</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white/5 p-4 rounded-2xl border border-white/10">
+                        <h4 class="text-sm font-bold mb-4 text-green-400">🖼️ صور النتائج</h4>
+                        <div id="admin-results-management" class="space-y-2 max-h-[200px] overflow-y-auto custom-scroll"></div>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-2xl border border-white/10">
+                        <h4 class="text-sm font-bold mb-4 text-blue-400">💎 لوحة الشرف</h4>
+                        <div id="admin-honors-management" class="space-y-2 max-h-[200px] overflow-y-auto custom-scroll"></div>
+                    </div>
+                    <div class="bg-white/5 p-4 rounded-2xl border border-white/10">
+                        <h4 class="text-sm font-bold mb-4 text-yellow-400">👑 نجمات الأسبوع</h4>
+                        <div id="admin-stars-management" class="space-y-2 max-h-[200px] overflow-y-auto custom-scroll"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-12 text-center opacity-40 text-[10px] font-bold text-[#18202B]">
+        <span>© ٢٠٢٦ جوري عبدالله | شركة مثقف</span>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
+    <script type="module" src="./script.js"></script>
+
+  </body>
+  
+</html>
